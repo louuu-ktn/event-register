@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html lang="th">
+
+
+<head>
+
+
+<meta charset="UTF-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Detail</title>
+
+
+
+<link rel="stylesheet" href="css/detail.css">
+
+
+<link href="https://cdn.jsdelivr.net/npm/tom-select/dist/css/tom-select.css" rel="stylesheet">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="detail-box">
+
+
+
+<img
+
+src="https://via.placeholder.com/600x300"
+
+class="banner"
+
+
+>
+
+
+
+
+<h1>
+
+WORKSHOP1
+
+</h1>
+
+
+
+<p>
+
+📅 วันที่: 28 มิถุนายน 2026
+
+</p>
+
+
+
+<p>
+
+⏰ เวลา: 18:00 - 22:00
+
+</p>
+
+
+
+<p>
+
+📍 สถานที่: ห้องประชุม A
+
+</p>
+
+
+
+<p>
+
+กิจกรรมแข่งขันเกมภายในองค์กร
+เพื่อสร้างความสัมพันธ์ระหว่างทีม
+
+</p>
+
+
+
+<div class="info">
+
+
+<h3>
+จำนวนผู้เข้าร่วม
+</h3>
+
+
+<p>
+45 / 100 คน
+</p>
+
+
+</div>
+
+
+
+<button id="openRegister">
+
+ลงทะเบียนเข้าร่วม
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+<!-- POPUP -->
+
+
+<div class="modal" id="registerModal">
+
+
+
+<div class="modal-box">
+
+
+
+<span id="closeModal" class="close">
+
+×
+
+</span>
+
+
+
+
+<h2>
+
+ลงทะเบียนกิจกรรม
+
+</h2>
+
+
+
+<form id="registerForm">
+
+
+
+<input
+
+id="fullname"
+
+placeholder="ชื่อ-นามสกุล"
+
+required
+
+>
+
+
+
+<input
+
+id="nickname"
+
+placeholder="ชื่อเล่น"
+
+required
+
+>
+
+
+
+
+<select id="department" required>
+
+
+<option value="">
+
+เลือกฝ่าย
+
+</option>
+
+
+<option>Business Developer</option>
+
+<option>Creative</option>
+
+<option>Documentary Team ทีมสารคดี</option>
+
+<option>Editor (short video)</option>
+
+<option>Graphic Design Team</option>
+
+<option>Mass Media Relations Manager</option>
+
+<option>Strategic Planner</option>
+
+<option>Videographer (short video)</option>
+
+<option>Documentation Department</option>
+
+<option>Finance Department</option>
+
+<option>Human Resources Department</option>
+
+<option>IT Team</option>
+
+<option>Project manager (To Write A Life Project)</option>
+
+<option>Project manager (รวมพลคนมิวสิคัลคลับ Project)</option>
+
+
+</select>
+
+
+
+
+<input
+
+id="phone"
+
+type="tel"
+
+placeholder="เบอร์โทร"
+
+required
+
+>
+
+
+
+
+<button type="submit">
+
+ยืนยันลงทะเบียน
+
+</button>
+
+
+
+
+</form>
+
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/tom-select/dist/js/tom-select.complete.min.js"></script>
+
+
+<script src="js/detail.js"></script>
+
+
+
+</body>
+
+
+</html>
